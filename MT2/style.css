@@ -1,0 +1,44 @@
+.main-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+h2 {
+  text-align: center;
+  font-weight: bold;
+}
+.container1 {
+  background-color: #b071bd;
+  border: 2px solid #000000;
+}
+.container2 {
+  background-color: #74aba3;
+  border: 2px solid #000000;
+}
+.container3 {
+  background-color: #ab8374;
+  border: 2px solid #000000;
+}
+span {
+  height: 24px;
+  width: 60px;
+  background-color: #230261;
+  color: #ffffff;
+  margin: 5px;
+  padding: 2px;
+}
+.box1 {
+  display: block;
+}
+.box2 {
+  display: inline;
+}
+.box3 {
+  display: inline-block;
+}
+div {
+  padding: 10px;
+}
+p {
+  font-weight: bold;
+}
